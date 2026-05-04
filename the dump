@@ -159,3 +159,6947 @@
 	["Horse"] = "require(2992217896):Fire('%s')";
 	["Kirito blades"] = "require(2992330335):Fire('%s')";
 	["AK"] = "require(2992342114):Fire('%s')";
+
+
+add(scripts, {
+	Name = "United Sukuna",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(118335269855795).Sukuna(args[1], "sukuna")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pizza Frenzy",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Burger Frenzy",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(77940463944758).burgur(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Laptop",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5082247692)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Moriyan Drone",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6564964464)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Purity Claws",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6144288679).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kitty Gloves",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4941950872).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Jinx",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(126027289435596).Jinx(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sharpest Sword",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(9012999007)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cid",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(89529616632600)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Aizen",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(89529616632600)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Vergil",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(89529616632600)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Yuta",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(89529616632600)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ichigo",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(89529616632600)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sukuna",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(89529616632600)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Natsuki Subaru",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(89529616632600)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Gojo Moveset",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(73990455301930).Gojo(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Zerx Gojo",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(103408394508146).unlimited(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Lixue's Hammer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(12882456972).hammer(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Goner",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4513235536).G(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cerberus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(87454024025428).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nebula Baldi",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(94012284258984)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Goku",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(129542151584373).GetVFX(args[1], "Goku")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Deku",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(129542151584373).GetVFX(args[1], "OneForAll (e,r,t,f,q)")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Old Unlimited Flex Works",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(131839761715186).unlimitedniggaworks(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "KJ",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(89529616632600)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Minos",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(125252942466544)(args[1], "minos2")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Jojo",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(125252942466544)(args[1], "jojo")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Garou",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(125252942466544)(args[1], "garou2")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Genos",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(125252942466544)(args[1], "genos")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Saitama",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(125252942466544)(args[1], "saitama2")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Gojo",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(125252942466544)(args[1], "sorcerer2")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Steve",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(93965670447581)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Devoyance Glitcher V4",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Blimp",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6029280597).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dodgeball Kid",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4722391208).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Primadon",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(126435509091696)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ninja Girl",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5724295147).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Neko V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7278868883).neko2(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Waifu",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(96018601382311).waifuwu(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Acorn Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Acorn")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Aesthetic Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Aesthetic")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Furry Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Furry")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Idk Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Idk1")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Idk2 Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Idk2")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Red Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Red")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Origional Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Origional")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Noob Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Noob")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Moves+ Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Moves+")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Maid+ Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Maid+")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Maid Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "Maid")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kawaii Pink Neko Owner",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "KawaiiPinkOwner")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kawaii Shark Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "KawaiiShark")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kawaii Pink Neko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(112055947383369)(args[1], "KawaiiPink")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Soul Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "AB Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "AR Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "AS Glitcher Remake",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "AXI Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Alone Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Artuco's Star Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Auxnos Glitcher Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Auxnos UXI Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "CT Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Infinite Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Unfair Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Interstellar Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Powerful Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "IDK GLITCHER",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Reminiscence Cytus Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Inlustris Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sadpm Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "UXI Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "N Glitcher R",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Undertale Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Disabled Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Thiago Glitcher V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Star Glitcher Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Intro Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Undertale Glitcher V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Karma Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "D Glitcher : UC",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Earthy Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Soda Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cringe Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Proxy Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Uxi Reborn",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4875475056)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Synthezizer Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Shattered Light Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Russian Cringe Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ducko Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Wao Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dimensional Paradox Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Super Derpz Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Quiet Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ryan Star Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "OP Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Super MS Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ethereal Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Galaxy Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Universal MS Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Murderer Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chaos Star Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sky Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Concelaed Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Derpz Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Star Glitcher V7",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nova Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Russian Star Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cytus Glitcher Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kek's Star Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Original Star Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Strat v2 Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Finium Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sprectraversum Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Exsorius Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Arbitrarium Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Guest Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Parallelence Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Awoken Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Excellence Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Devoyance Glitcher V3",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Severance Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nebula Star Glitcher V1.2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nebula Star Glitcher V1",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "NI-CISYNIA Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Characterization Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Galaxy Glitcher Anime Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "TYTMXHFL rela's Edit Glitcher 1",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "TYTMXHFL rela's Edit Glitcher 2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chromospheric Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Last Star Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		const player = (function(name)
+			for index, value in game:GetService("Players"):GetPlayers() do
+				if string.sub(string.lower(value.Name), 0, string.len(name)) == string.lower(name) then
+					return value
+				end
+			end
+			return nil
+		end)(args[1])
+		if player then
+			const health = Instance.new("Folder")
+			health.Name = "Health"
+			health.Parent = player.Character
+			require(74444736936643)(args[1], self.Name)
+		end
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cytus Edit Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Derpz Glitcher: The Final Chapter",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "GX Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Help Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hemispheric Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Liksn11 Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Omni Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Abstract Glitcher V1.2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Artuco's Star Glitcher V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Awakened Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cyan Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cytus 2R Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sans Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Soda Switcher Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Spectrum Glitcher CR (-stop)",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Robot Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sky Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Apectrum Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Spectrum Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Star Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Star Glitcher V7",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Star Time Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sythenizer Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Thiago's Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ultimate Star Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Warrior Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Paragon Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Friend Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Universal Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Onii Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Soul Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chaotic Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Golden Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Super Reality Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Unithereal Glitcher Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "AOM Glitcher Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Till It's Over Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Decimation Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Auxnos Glitcher V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Axiom Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Big Axiom Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chaos Glitcher Rewritten",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Etheral Glitcher Rewrite",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cyrus Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Celestial Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dimensional Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Etheral Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "External Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Friend Glitcher Reborn",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Galaxy Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Gek Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Leaf Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "MS Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Meme Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Midnight Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Mr Pixels Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Murderer Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nebula Star Glitcher V1.1",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "PewDiePie Star Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Quantom Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Reality Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Silent Glitcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Elio Blasio",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Police Blasio",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5049336886):Fire(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Queens Guard Blasio",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5049852860):Fire(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Swat Blasio",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5054849946):Fire(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Syrian Soldier Blasio",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4967315171).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Trump Blasio",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5186991208).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Aether Lightning / Lightning Emperor",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Executioner Brutallus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Bomb Vest V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(1232280447).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Bomb Vest V1",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(970557341).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nuclear Missile Launcher Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nuclear Missile Launcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nuclear Missile",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7804327506).amigodogodenot123(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sledge Hammer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8038037940).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Wind Katana",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Gunjourer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dominus Empyreus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Bow Master",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Abyss Eye",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Singing Me",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Trap Rifle",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Notive",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Fred Bear",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(13761549843).pedobear(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Lunarist Gauntlet",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hooded Arch Angel",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Skull Kid",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Marble Stun Hammer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Preach",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Creep",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Internal War",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pizza Guy",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(14021508601).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Wiron",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7972125129).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Wasp Fighter Jet",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5860060462).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Tiny Infernus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8828734242)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Rolling Ball Omen",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8824302289).omen(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Road Rogue",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7473216460).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Mercenary",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5177488826).Soldier(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Halo Master Chief",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5812973403).Halo(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Gale Fighter",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Fruit Launcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6226957648).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Flying Spaceship",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4922372692).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Firework Organizer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8824302289).omen(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Elite Combine",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7548845598).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Eden Security Drone",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4021519500).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Atlas Axe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Memento Mori",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7473246984).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sadique / Sadist Redux",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Broken Angel",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Goner",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4536456687):Fire(args[1], "a")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Telekinesis",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5201088212).load(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ender",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ender?",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Eyo-Zen V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5892684980).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "What Another One V1.5",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Omni God",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Outcast",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Comedic Chaos",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8837899654).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Demoknight",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(9075443934).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "True Madness V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8038084808).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Distraught Fire Elemental",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6492319825).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Red Mist",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7473206349).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chess King",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6223977609).ChessKing(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Animation Man",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8076428410).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Florus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7972247318).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pet Leash",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8375420639).get("PetLeash", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Terraprisma",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8038024771).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Night's Edge",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8665701840).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Minecraft Potions",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8753925776)(args[1], true)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Zal_go The Corruptor",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8165331700).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Thanos",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2960340602):Fire(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Meerin",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Neptunian V5 Remake",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Buff Noob",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2946085544):Fire(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dominus Astra",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2946064785):Fire(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chara V1",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2945816118):Fire(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Jane Doe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4599267783).ooga(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Diamond Sword",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5300507859).Dark(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Evelyn",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Shopping Cart",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2959866384):Fire(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nullioner",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7972181516).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Soul Reaper",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7972086233).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Craze Runner",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7972228214).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Crawl",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7972019185).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Parkour",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8076509064).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "True Insanity",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7972153307).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Vancuit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(8037922072).CLoad(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dvd Man",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6843126490).dvd(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Deadly Lazer Sun V3",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4528360948):Fire(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Deadly Lazer Sun V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Deadly Lazer Sun V1",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4658348819):Fire(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Biggest Memer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6295686651)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Da Feets",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6223977609)["Da  feets"](args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Portable Screen",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5928380931).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Crazy Dance",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7515404366)(args[1], "distract")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Solem Vow",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7400426012).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The Boys",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7473297462).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Mimicry",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7400411100).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Meme Machine",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2959842532):Fire(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Slaughter Bob",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7082061549).detroitbottom(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Liron",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7071265233).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Omega",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6856371401)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Crazy Ex",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6953422184)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Guillotine (Player...)",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5786385249)("mald", ..., "guillotine")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Firing Squad (Player...)",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5786385249)("mald", ..., "squad")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Arsenal Delinquent",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(1525600089).goldentec(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sin Ultimate",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6583572269).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Doge Army",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5115249013).fehack(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Minion Army",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3224813865).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Mirror Man Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6764771009).run(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Orb Visualiser [>play id]",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4840756025)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Psychocider",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Godspeed",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3957090799).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Malus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6226860871).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The Alchemist",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6224178099).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Shouto Todoroki",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6646850627).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Fumo Cirno",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6838409424).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kanna",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(03485547628).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The World Crazy Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5856107152)("jojo", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hallow The World",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6498729741)("HW", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Made In Heaven",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("MIH", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "King Crimson",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("KC", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Shadow The World Requiem",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6497734492)("STWR", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The World Over Heaven",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("TWOH", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Stand Arrow",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("Arrow", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Killer Queen",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("KQ", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Uderpzal",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5931089380).uderpzal(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Rayman",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6801506680).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Deathwish",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6798837348).Deathwish(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Derpz Hoverboard",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6788741042).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Coup D'etat",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6224174695).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Star Redemption",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6226090258).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Yannies's SGR",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5620001187).csg(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Another",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5659724224).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "BlueGuestreborn1's Script",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6365402810).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hololive Fubuki",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5907637844).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kill Machine",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6375409514).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Light",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6288466793).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Rune",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6300537800).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Koreman",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6364332345).me(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dimensiona",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4957540270).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Firey Switcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5748722400).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "SGR Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4721742420):SpectrumOP(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Zero Switcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5745831816):Alpha(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Drone Minigun",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5248023821).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "War Phoenix",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6569530296).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Green Lantern",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6513716743).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "APC Tank",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6569622359).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kazotsky Kick",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6728874428).basskick(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Uber God V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6511253627).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pro Knife",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6569617509).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Tangel",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6226452825).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Split Head",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5760009753).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Emma U V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6226173369).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Killbot V3",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6688474792).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Noobygames Dark Staff",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Musketeer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6583606008).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Amethyst Mask",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6583574020).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Magic 8ball",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6438191748).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hellset",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6569726017)[...] = "Dark"
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Fight Mode",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6438401832).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Lightning Fighter",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5813888007).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Charlie Chaplin",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6606289064).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "God's Abandoned Daughter V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5151004305).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "R15 Giant Hulk",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6587614770).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ruin Finale",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6473649573).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Smite",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Marenol",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6473758752).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Spectre",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6058222319).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Luster's Pirate",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6543481472).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Lunatic",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5813708464).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grab Killer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6460913193).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dread Hunter",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6511194429).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Burn",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6478479994).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cyber Dominus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6511258944).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Glockcider",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Oros Staff",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6099971134).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Guts V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6438169891).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dominus Coelum",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6489672292).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Vronicus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6485092713).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Radioactive Reaper",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6478070465).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Brew Pot",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6438188455).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dominus Praefectus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6472920124).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Spazzing Out",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6455499392).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Junkbot",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6438196691)(args[1], "JUNKBOT")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chips",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5097644333).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Light Circlet",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5813748809).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Rannoch",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6375564504).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The Holiest Wrench",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6419718698).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dearsister Pistol",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6332990586).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ice Walker",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6319945511).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ancient Magician",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6352223238).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The Nightfall",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6319870493).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "False God",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6058215921).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "RachJumper",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6099334284).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Aeshma",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6342834455).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Operation Noob Event",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6269838898).load()
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Voodoo Child V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Voodoo Child",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Gem Master",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5935318869).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sakura Blade",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6226360016).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Clarant Blade",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6099967332).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Broly",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6029173293).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Marx",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5813723371).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Magma Defender",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5813766312).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Emer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5813759403).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Fake Noot Noot",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4661083363).eliza()
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Helkern Mech",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5813823244).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Polaris Cube",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6583577614).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Senko",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6538030830).SenkoSan(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Can't Sleep",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6225799838).run(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Maddox",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Mrs. Bye Bye",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4945682948).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pandora",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pink Barbie Car",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4745872847).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "ROAD ROLLER DA",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Star Platinum",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5534238329)(args[1], "StarPlatinum")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The All Seeing Hand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5375399205).Player(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The World",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("TW", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Toxicity",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4936620258):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Andrfixs Msg Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "I N S A N I T Y",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6223977609).Insanity(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hell Dominus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5396767447).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chillingo",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6126846548).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "4 Spin Shuriken",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "500 Pound Ball",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5018462111):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "ASG",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5306145175).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "ASHA",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5408257176).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "AXR Piercer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5014529750):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Asylum",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Asylum V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "AdNOnis",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5908631416)()
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Admin Disabler",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5293427850).op("very op yes")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Aether Bracelet",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Agent Agony",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Agent Wesker",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4932690106).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ali",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Angel",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Angel And Demon",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5166703170).load(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Angelic Rainbow Goner",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4939833529).G(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Another Sans",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4952709475).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Another Scythe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4810850766).Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Aquatic Mage",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Arch Angel",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2972034986):Fire(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ares the Bladist",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5813806760).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Armo Drill Hand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Armor Money Stand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5164017575)("TH", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Artemis Sword",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Articulacy",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5730283203).Articulacy(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Axiomette",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5018330008):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Balance God",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Bald Man With Powers",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5176617106).load(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Baldi",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4655442549).Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Banzai Bazooka",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Baseball Bat V4",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4559963876).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Beerus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Betty Noire",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5139373601).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Big Daddy",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Big Hammer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Big Smoke",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Billie Eilish",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6213717452).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Black Dragon Exe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Black King Crismon",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5164017575)("WS", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Blade Magician",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4696442000).load(args[1], "loaf")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Blind Reaper",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4665382251).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Boom X4",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2830670878):Run(args[1], "i baked you a pie")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Bow Master",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4529618784).bruh(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Brick Hamman",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Brutal Anti Furry",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Brutal Overlord",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Burning Darkness",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5209951430).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cactos The Fallen God",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4667578923).jacob(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cadilac",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4745872847).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Calamity",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Calamity V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chain Magician",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chaos",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chaotic God",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chara EDIT",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "ChemZBye",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5024271070):Start(args[1], "AAA")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Christmas Demolitionist",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6032614184).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Chrono Sentinel",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cop",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Corrupted V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4864346299).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Crazy Diamond",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("CD", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Creeper",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4708818072).Oaeh(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cross Sans",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cube Buster",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4661906279).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cubix",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cyber Monarch",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Cyber Warden",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2945942634):Fire(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "DOE",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5408044316).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dark Noob Staff",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Death",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4653294841).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Death Claws",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5030542276).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Demise",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5030531978).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Desolate",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6088494183).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dio Sans",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5012377657).Stand(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Disturbed",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6099363076).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dominant",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4470057542).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dominus Corona",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dominus Phaedra",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dominus Switcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3424188196).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Double Guns",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4701773380).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dssj3v2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5051013449).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dubstep Gun",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4442010059).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Dynamo",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3592159943).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Eerin",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Egg Dog",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4460809464).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Wunderwaffe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Emoji God",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5823684505).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Empyr",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Empyrous",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ender V4",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6226531940).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Evil Horsemen",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3737497650).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Eyo-Zen",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Fallen Anger",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Fcsrz",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5084695239).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Felipe Ascension",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5339034667):Start(args[1], "AAA")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Felipe Ascension Full",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6091257111).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Felipe EDIT",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5419572761):Start(args[1], "Admin")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Flamingo Platinum",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("FP", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Flying Teat Ball",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5185119522).load(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Force Choke",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5030052105).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Frieza",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "GFC",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5408062229).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "GLOB",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5408227768).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Gaster",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Genocider",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Giant Glock Gun",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2959952198):Fire(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Giant Ultra Sans",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5336360739).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Giorgio Sans",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4930325164).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Girl Reaper",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(03219306353).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Gladiator",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3507004797).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Gnome Launcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4907001821).gnome(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "God Of Shapes",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4702356401).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "God Slayer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4698941018).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "God Stand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5237540972).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "God's Abandoned Daughter",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5151004305).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Golden Gun",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4670612751).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Golden Ring",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4769118199).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Good Cop",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4697514241).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grab Gun",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4804256797):Fire(args[1], "a")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grab Knife V1",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grab Knife V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grab Knife V3",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grab Knife V4",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grab Knife V4 Safe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grab Knife V4 Premium",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grab Knife V4 Premium Safe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grass Man",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5209210329).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Grav Hammer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4702851632).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Guardian Gate Keeper",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5072179438).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Gun MLG",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4768250046).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Assassin",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5217353294).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "HAM",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5408070604).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hacker",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4982745702).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hacksaw",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4560014954).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hallow Slayer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2675506369).hal(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Headphones",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5003772814).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Holiday Feelings Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5798223634).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hoodie Stand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5164017575)("KCR", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hover Bike",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4652456395).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "R15 Hover Bike",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6701182073).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Hype Unleashed",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4469835482).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "I.R.O.N",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4736979488).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ice Cream",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ice Neptunian",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Iluminati",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2945897470):Fire(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Imposter",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5828018389)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Incension",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Indrish Zrestik",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5019013695):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Inferno",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4698997515).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Infinity Gaunglet",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4622105140).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Infinity Gaunglet V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5332028482).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Influx",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5089116221).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Insane Geocider",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Iron Man",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4949149864)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Iron Nazi",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5493872436).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Is Gone",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2800498919):Run(args[1], "i baked you a pie")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Jester",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4670278173).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "JoJo Gaunglet",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4570858053).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "JoJo Stands",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5029154308).skid(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "John Doe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "John Doe Blaster",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4963046652).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "John Wick",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4721853215):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Jump In The Caac",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4702631513).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "KAOI",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5408161881).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Karambit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4652908514).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kazoo Kid",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4827295805).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kidnap Gui",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5121582789).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Killbot GKB",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5334345785).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Killbot V1",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Killbot V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Killbot V2 Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Killbot V2 Official",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "King Ashoal Hammer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4932680647).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kirito Blades",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4692761134).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kitchen Gun",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4692732456).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Krystal Dance",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Kuma",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6099324864).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Lost Dead Astronaut",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5014286842):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Lunar Rabbit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5166762777).load(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Lustris V1",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2845906776).ooga(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Lustris V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4867877044).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "M16A3",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4738642243).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Magic Broadsword",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4941688312).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Magic Warrior",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5201019051).load(args[1], "i baked you a pie")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Magma Blade",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5014563257):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Mario Stand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5154400874).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Master Of Elements",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4613142557).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Mega Titan",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4875502693).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "More Guns",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4922496226).Dreamer(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Motolov",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4738637093).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Mr Bye Bye",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Mr Ware",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Mr Ware V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Murderer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3709746847).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Musterd Gas",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2989312214).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "NG3",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5407178653).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nebula Staff",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5152312822).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nectula",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3224070083).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "NelfHelm Boss",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4769128965).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Neptunian V",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Neptunian V Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Neptunian Gun Knife",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Neurotic",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "No Head Man",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5161627296).GOD(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Noob Knife",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4678565946):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Noob Staff",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4931685212).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Noob Stand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("MTW", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Noobcider",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4721712660).vi(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Normal Stand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("KQ", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nuclear Minigun",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5176504023).load(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Nuclear Toxic Hulk",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4844357782).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "OP Entity",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4484551798).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Omega Chara",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5300018825).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Omega Gaster",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5299793703).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Omega Sans",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5292863529).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Oof Sans",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4930245801).Sans(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "OofNos",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5221007407).oofth(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "PART",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5408268209).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Peculiarity",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4764820430):Table_MSG(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pharaoh",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Piggy",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5162050572).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pink Guns",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "PipBoy",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4939065623).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pipe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4560063191).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Player Size Gui",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5194254117).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Poison Gods Blade",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5185282393).load(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Portal Gun",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4942134331).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Powerfull Eye",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5234402758).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Prism Code",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Project 44033514",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5150855227).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pulse",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5018304703)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Pumpkin Overseer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4702210473).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Purple Bog Monster",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5176704597).load(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Purple Guy",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5303528309).G(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "RLL",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5018042393):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ragdoll Pan",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2946000013):Fire(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Rainbow Goner",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4949010161).G(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Rainbow Stand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4930502743).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ravenger",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ravenger V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6099373575).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Reality Orb",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Red Mr Bye Bye",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4871023391).load(args[1], "loaf")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Red Neptunian V",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Red Scythe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3543603059).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ruby Golem",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5014302712):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ruin EX",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ruin Erratum",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ruin IX",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ruin LX",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ruler Of the Universe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4967832773).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "S Thomas",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5014354119):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "SCP 096",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "SCP 106",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "SGRS",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4521367095).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "SS Detector",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5486428805).Detect(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sadique / Sadist",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Saneeees",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4176847784).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sans Gaster",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3628802124).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sans Last Breath Another Edit",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4507584604).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Satanic Samurai",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4735130128).hal(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "School Shooter",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2826823504):Run(args[1], "i baked you a pie")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "School Shooter Remake",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3548505226):Fire(args[1], "i baked you a pie")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Scissor Zombie",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5195833016).load(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Scythe",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5176829184).load(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Server Admin",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4665394711).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Shackluster's Knife",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4702233499).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Shield Fiend",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4703411081).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Shini-G4-MI",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4610405562).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Shrike",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sin 3.5",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2787132106):Run(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sin Dragon",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sin V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4710057607).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Skid Switcher V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5382391946).skids2(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Skuller",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5405863585).G(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Slapping Fish",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5180702303).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Snow Golem",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4697837332).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Snow Machine",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4570458887).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Solaris",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2946060158):Fire(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Spell Caster",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4878971408).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Spiderbot",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4666386879).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Spiderman",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5010081614):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Spongebob Bus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5206315724).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Squat Man",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6049369369).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Starlight",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4874790622).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Steve Stand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4902600443)("STV", ...)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Studio",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4698656280).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Suicide Injection",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4942136324).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Sun God",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5185178205).load(args[1], "hack")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Super MSG",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5339730995).owo(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Supernova",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5407130919).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Switcher",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4666430249).cancerv3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Switcher V4",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4639995976).v4(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Syrian Soldier",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4967315171).load(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "TB Flamethrower",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4483948796).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Matteo Flamethrower",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "TV",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5408234869).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Tall Man",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5760006539).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Tank",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5068511197).insert(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Tatrionical Fataliser",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4702362667).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Tea",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3543575474).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Techno Fairy",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4872735633).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Telemons's Hammer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4942331079).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Terraria Sword",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5185317856).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Tesseract",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4611972434).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Thanos Glove",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7714457940).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The Amulet",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5813871571).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The Ancient Voodoo Child",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6243450493).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The Hand",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3095760045):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The Holy Vaccum",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4932480712).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The Hotline",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5813879549).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "The Murderer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5122252940)(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Thomas The Tank Engine",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4702393505).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Thug Skeleton",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5199565192).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Toxi",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4766340057).ww(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Turbolizer?",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6042884042).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Turret Car",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5185235553).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "UFO",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5408177599).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ubergod",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4666103936).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ultimate Guest",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4952074297).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ultra Ali",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(3287961196):Fireplace(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Ultra Sans",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5191195848).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Umbra Mercenary",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4766332788).vv(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Unknow Magic",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4721880357):Fire(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "VRON",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5408250642).c3(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Van (Target Name)",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(7219625364).Van(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Vereus",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4875169740).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Viankos",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6123029966).vian(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Video Powers",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4702362667).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Void",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4470446746).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Void Boss",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4769881811).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Void Boss V3",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4175593306).Void(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Void Eye",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4769099074).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Void Prince",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4771194490):void(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Vortex Gaunglets",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5030632363).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "WDY Form",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5150834064).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Wanderer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5234431005).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Warden",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4698484171).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "What Another One V2.5",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(2598638616).coolify(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "What Another One V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "What Another One V1",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Will Of Justice",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5138330292).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Winter Conjurer",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4702823533).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Wyvern",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4661961003).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Xester",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(74444736936643)(args[1], self.Name)
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Xester V2",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6099241563).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Yellow Sword",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5166648286).load(args[1], "test")
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Zalgo",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5225108665).Dark(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Zamazu",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4697880637).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Zen Master",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(5072179438).eliza(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Zenith BR-70",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4590297182).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Zephir",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(6099248386).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Zubus Grab Knife",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4528405939).load(args[1])
+	end,
+	Source = "",
+})
+add(scripts, {
+	Name = "Zythian",
+	Function = function(...)
+		const args = pack(...)
+		const self = remove(args, 1)
+		require(4666351790).load(args[1])
+	end,
+	Source = "",
+})
